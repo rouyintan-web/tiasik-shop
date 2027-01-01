@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111714">
+  <meta name="description" content="TIASIK؛ قالب فروشگاهی فارسی واکنش‌گرا با جلوه سه‌بعدی نمایشی و شخصی‌سازی ظاهری.">
+  <meta name="color-scheme" content="light">
+  <title>TIASIK | فروشگاه پوشاک و اکسسوری</title>
+  <link rel="icon" type="image/svg+xml" href="assets/tiasik-mark.svg">
+  <meta name="referrer" content="no-referrer">
+  <link rel="preload" as="image" href="assets/hero-fashion.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">رفتن به محتوای اصلی</a>
+  <div class="announcement-bar">
+    <span>متن نمونه ارسال و بازگشت؛ پیش از انتشار اصلاح شود</span>
+    <span class="announcement-sep">✦</span>
+    <span>قالب فروشگاهی قابل شخصی‌سازی</span>
+  </div>
+
+  <header class="site-header">
+    <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="باز کردن منو"><span class="menu-lines"></span></button>
+    <a class="brand" href="#home" aria-label="تیاسیک، صفحه اصلی">
+      <img src="assets/tiasik-mark.svg" alt="" class="brand-mark">
+      <span class="brand-word">TIASIK<span class="brand-dot">.</span><small>STYLE, YOUR WAY</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="منوی اصلی">
+      <a class="active" href="#home">خانه</a>
+      <a href="#products" data-category-link="همه">فروشگاه</a>
+      <a href="#products" data-category-link="پوشاک">پوشاک</a>
+      <a href="#products" data-category-link="کیف و کفش">کیف و کفش</a>
+      <a href="#about">درباره تیاسیک</a>
+    </nav>
+    <div class="header-actions">
+      <label class="header-search"><span>⌕</span><input id="headerSearch" type="search" placeholder="جست‌وجوی محصول..." aria-label="جست‌وجوی محصول"></label>
+      <button class="icon-btn theme-toggle-btn" id="themeToggleBtn" type="button" aria-label="فعال‌کردن حالت تاریک" title="تغییر حالت روشن و تاریک"><span id="themeToggleIcon" aria-hidden="true">☾</span></button>
+      <button class="icon-btn cart-trigger" id="cartBtn" type="button" aria-label="باز کردن سبد خرید" title="سبد خرید">
+        <svg class="bag-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M5.2 8.7h13.6l-.9 11H6.1l-.9-11Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M9 8.7V6.5a3 3 0 0 1 6 0v2.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+        <span class="cart-label">سبد خرید</span>
+        <i id="cartCount" aria-label="تعداد کالاها" aria-live="polite">۰</i>
+      </button>
+      <button class="icon-btn" id="wishlistBtn" type="button" aria-label="علاقه‌مندی‌ها" title="علاقه‌مندی‌ها"><span class="heart-icon" aria-hidden="true">♡</span><i id="wishlistCount">۰</i></button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div id="home" class="anchor-target"></div>
+    <section class="hero-section">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> مجموعه تازه رسیده</div>
+        <h1>استایل تو،<br><em>قانون توست.</em></h1>
+        <p>انتخاب‌هایی برای هر روز؛ ساده، خوش‌ساخت و ماندگار. سبک خودت را پیدا کن و با خیال راحت انتخاب کن.</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">مشاهده محصولات <span>←</span></a>
+          <a href="#about" class="text-link">داستان تیاسیک <span>↗</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-avatars"><b>ت</b><b>م</b><b>ن</b><b>+</b></div>
+          <div><strong>نمونه فروشگاه قابل شخصی‌سازی</strong><small>نام، محصولات، قیمت، نشان‌ها و امتیازها همگی نمونه‌اند</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrap">
+          <img referrerpolicy="no-referrer" src="assets/hero-fashion.svg" alt="استایل پاییزی و پوشاک مدرن" class="hero-image" fetchpriority="high" decoding="async">
+          <div class="hero-image-shade"></div>
+          <div class="hero-image-caption"><span>01 / 04</span><strong>THE EVERYDAY EDIT</strong></div>
+        </div>
+        <div class="hero-3d-badge"><span>✧</span> DEPTH EXPERIENCE</div>
+        <div class="floating-note"><span class="note-star">✳</span><div><b>NEW SEASON</b><small>انتخاب‌های تازه</small></div></div>
+        <div class="hero-stamp">T<br><small>STYLE</small></div>
+      </div>
+      <div class="hero-bottom-line"><span>01</span><span class="line"></span><span>متن نمونه کالکشن</span><span class="scroll-hint">اسکرول کن ↓</span></div>
+    </section>
+
+    <section class="benefit-strip" aria-label="بخش‌های نمایشی قالب">
+      <div><span class="benefit-icon">✦</span><span><b>انتخاب آسان</b><small>جست‌وجو و دسته‌بندی روشن</small></span></div>
+      <div><span class="benefit-icon">⌁</span><span><b>اطلاعات ارسال نمونه</b><small>هزینه و عملیات ارسال متصل نیست</small></span></div>
+      <div><span class="benefit-icon">↺</span><span><b>بخش قوانین نمونه</b><small>متن واقعی فروشگاه باید جایگزین شود</small></span></div>
+      <div><span class="benefit-icon">♡</span><span><b>اطلاعات پشتیبانی</b><small>متن تماس قابل ویرایش است</small></span></div>
+    </section>
+
+    <div class="signature-band" aria-label="امضای بصری تیاسیک">
+      <span class="signature-rule" aria-hidden="true"></span>
+      <span class="signature-symbol" aria-hidden="true">✳</span>
+      <span class="signature-kicker">THE TIASIK EDIT</span>
+      <span class="signature-copy">جزئیات کوچک، انتخاب‌های ماندگار</span>
+      <span class="signature-rule" aria-hidden="true"></span>
+    </div>
+
+    <section class="category-section section-shell">
+      <div class="section-heading">
+        <div><span class="eyebrow">BROWSE BY CATEGORY</span><h2>از کجا شروع کنیم؟</h2></div>
+        <a href="#products" class="text-link">همه دسته‌ها <span>←</span></a>
+      </div>
+      <div class="category-grid">
+        <button class="category-card category-large" data-category="پوشاک">
+          <img referrerpolicy="no-referrer" src="assets/category-fashion.svg" alt="پوشاک زنانه و استایل روزمره" loading="lazy" decoding="async">
+          <span class="category-overlay"></span><span class="category-label"><small>01 / FASHION</small><b>پوشاک</b><i>مشاهده مجموعه ↙</i></span>
+        </button>
+        <button class="category-card" data-category="کیف و کفش">
+          <img referrerpolicy="no-referrer" src="assets/category-shoes.svg" alt="کفش و اکسسوری" loading="lazy" decoding="async">
+          <span class="category-overlay"></span><span class="category-label"><small>02 / BAGS & SHOES</small><b>کیف و کفش</b><i>مشاهده مجموعه ↙</i></span>
+        </button>
+        <button class="category-card" data-category="اکسسوری">
+          <img referrerpolicy="no-referrer" src="assets/category-accessories.svg" alt="اکسسوری و زیورآلات" loading="lazy" decoding="async">
+          <span class="category-overlay"></span><span class="category-label"><small>03 / ACCESSORIES</small><b>اکسسوری</b><i>مشاهده مجموعه ↙</i></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="products-section section-shell" id="products">
+      <div class="section-heading products-heading">
+        <div><span class="eyebrow">THE TIASIK EDIT / WEEKLY SELECTION</span><h2>انتخاب‌های این هفته</h2><p>قطعه‌هایی که به سادگی با استایل تو هماهنگ می‌شوند.</p></div>
+        <div class="product-controls">
+          <label class="select-wrap"><span>مرتب‌سازی</span><select id="sortSelect"><option value="featured">پیشنهادی</option><option value="low">ارزان‌ترین</option><option value="high">گران‌ترین</option><option value="new">آخرین افزوده‌ها</option></select></label>
+        </div>
+      </div>
+      <div class="filter-row" id="filterRow">
+        <button class="filter-chip active" data-category="همه">همه محصولات <span id="allProductCount">۸</span></button>
+        <button class="filter-chip" data-category="پوشاک">پوشاک</button>
+        <button class="filter-chip" data-category="کیف و کفش">کیف و کفش</button>
+        <button class="filter-chip" data-category="اکسسوری">اکسسوری</button>
+        <div class="filter-search"><span aria-hidden="true">⌕</span><input id="productSearch" type="search" aria-label="جست‌وجو در محصولات" placeholder="بین محصولات بگرد..."></div>
+      </div>
+      <details class="advanced-filter-panel" id="advancedFilterPanel">
+        <summary><span>فیلترهای دقیق‌تر</span><span class="advanced-filter-status" id="activeAdvancedFilterCount" aria-live="polite">۰ فیلتر فعال</span></summary>
+        <div class="advanced-filter-controls">
+          <label class="advanced-filter-field">سایز
+            <select id="sizeFilter"><option value="">همه سایزها</option></select>
+          </label>
+          <label class="advanced-filter-field">رنگ
+            <select id="colorFilter"><option value="">همه رنگ‌ها</option></select>
+          </label>
+          <label class="advanced-filter-field advanced-price-field">حداکثر قیمت
+            <span id="priceMaxOutput">همه قیمت‌ها</span>
+            <input id="priceMaxRange" type="range" min="0" max="1000000" step="50000" value="1000000" aria-label="حداکثر قیمت محصولات">
+          </label>
+          <label class="advanced-stock-field"><input id="stockOnlyFilter" type="checkbox"> فقط کالاهای موجود</label>
+          <button type="button" class="advanced-filter-reset" id="clearAdvancedFilters">پاک‌کردن فیلترها</button>
+        </div>
+      </details>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>چیزی پیدا نشد</h3><p>عبارت دیگری را جست‌وجو کن یا فیلترها را تغییر بده.</p><button class="btn btn-outline" id="clearFilters">پاک‌کردن فیلترها</button></div>
+      <p class="section-disclaimer demo-catalog-notice">نام، عکس، قیمت، موجودی، تخفیف، امتیاز و برچسب محصولات فعلی صرفاً داده‌های نمونه هستند و تأییدکننده فروش یا نظر مشتری واقعی نیستند.</p><div class="products-footer"><span>نمایش <b id="visibleCount">۸</b> محصول از مجموعه منتخب</span><button class="text-link" id="showAllBtn">نمایش همه محصولات <span>↓</span></button></div>
+    </section>
+
+    <section class="editorial-section">
+      <div class="editorial-image"><img referrerpolicy="no-referrer" src="assets/editorial-fashion.svg" alt="استایل شهری و خرید پوشاک" loading="lazy" decoding="async"></div>
+      <div class="editorial-copy"><span class="eyebrow">THE TIASIK NOTE / 01</span><h2>کمتر انتخاب کن.<br><em>بهتر انتخاب کن.</em></h2><p>ما به لباس‌هایی باور داریم که بیشتر از یک فصل همراهت می‌مانند. اینجا قرار نیست شلوغش کنیم؛ قرار است انتخاب را ساده‌تر کنیم.</p><a href="#products" class="btn btn-light">دیدن انتخاب‌ها <span>←</span></a></div>
+      <div class="editorial-number">01<span>/</span>03</div>
+    </section>
+
+    <section class="about-section section-shell" id="about">
+      <div class="about-copy">
+        <span class="eyebrow">ABOUT THE STORE</span>
+        <h2>فروشگاهی برای <em>انتخاب‌های بهتر.</em></h2>
+        <p>این بخش برای معرفی فروشگاه شما آماده شده است. داستان برند، نوع محصولات، مزیت‌های واقعی و دلیل انتخاب فروشگاه را اینجا بنویسید. متن فعلی صرفاً نمونه است و پیش از انتشار باید با اطلاعات واقعی جایگزین شود.</p>
+        <a href="#contact" class="btn btn-primary">اطلاعات تماس <span>←</span></a>
+      </div>
+      <div class="about-points">
+        <div><b>01</b><span><strong>محصولات منتخب</strong><small>توضیح کوتاه درباره کیفیت و انتخاب محصولات</small></span></div>
+        <div><b>02</b><span><strong>خرید ساده</strong><small>مسیر روشن از انتخاب کالا تا ثبت سفارش</small></span></div>
+        <div><b>03</b><span><strong>راه‌های ارتباطی</strong><small>اطلاعات واقعی تماس و پاسخ‌گویی را وارد کنید</small></span></div>
+      </div>
+    </section>
+
+    <section class="size-guide-section section-shell" id="size-guide">
+      <div class="section-heading">
+        <div><span class="eyebrow">SIZE GUIDE</span><h2>راهنمای انتخاب سایز</h2><p>جدول زیر نمونه است؛ اندازه‌ها را با جدول واقعی برند جایگزین کنید.</p></div>
+      </div>
+      <div class="table-wrap"><table class="size-table"><thead><tr><th>سایز</th><th>دور سینه</th><th>دور کمر</th><th>دور باسن</th></tr></thead><tbody><tr><td> S </td><td>۸۴–۸۸</td><td>۶۶–۷۰</td><td>۹۰–۹۴</td></tr><tr><td> M </td><td>۸۸–۹۴</td><td>۷۰–۷۶</td><td>۹۴–۱۰۰</td></tr><tr><td> L </td><td>۹۴–۱۰۰</td><td>۷۶–۸۲</td><td>۱۰۰–۱۰۶</td></tr><tr><td> XL </td><td>۱۰۰–۱۰۸</td><td>۸۲–۹۰</td><td>۱۰۶–۱۱۴</td></tr></tbody></table></div>
+      <p class="section-disclaimer">واحد اندازه‌گیری سانتی‌متر است. این اعداد نمونه نمایشی‌اند و نباید بدون بررسی برای فروشگاه واقعی استفاده شوند.</p>
+    </section>
+
+    <section class="customer-info-section section-shell" aria-label="اطلاعات مشتریان">
+      <article class="info-card" id="shipping"><span class="eyebrow">DELIVERY</span><h3>روش‌های ارسال</h3><p>روش ارسال، محدوده‌های پوشش، هزینه و زمان تحویل را مطابق قرارداد شرکت حمل‌ونقل و سیاست واقعی فروشگاه وارد کنید.</p><ul><li>روش ارسال: [نام شرکت یا روش ارسال]</li><li>زمان تقریبی: [بازه تحویل]</li><li>هزینه ارسال: [تعرفه فروشگاه]</li></ul></article>
+      <article class="info-card" id="returns"><span class="eyebrow">RETURNS</span><h3>شرایط بازگشت کالا</h3><p>مهلت و شرایط بازگشت باید مطابق مقررات قابل اعمال و سیاست واقعی فروشگاه نوشته شود. متن نمونه حاضر تعهد حقوقی ایجاد نمی‌کند.</p><ul><li>مهلت اعلام درخواست: [مهلت واقعی]</li><li>وضعیت کالا: [شرایط پذیرش]</li><li>روش پیگیری: [راه ارتباطی]</li></ul></article>
+    </section>
+
+    <section class="faq-section section-shell" id="faq">
+      <div class="section-heading"><div><span class="eyebrow">HELP CENTER</span><h2>پرسش‌های پرتکرار</h2><p>پاسخ‌ها را با روند واقعی فروشگاه خود هماهنگ کنید.</p></div></div>
+      <div class="faq-list">
+        <details><summary>چطور سفارش خود را ثبت کنم؟</summary><p>محصول و گزینه‌های موردنظر را انتخاب کنید، آن را به سبد خرید اضافه کنید و فرم ثبت سفارش را تکمیل کنید. در این نسخه نمایشی، ثبت سفارش فقط در مرورگر انجام می‌شود.</p></details>
+        <details><summary>آیا پرداخت آنلاین فعال است؟</summary><p>خیر. این بسته یک قالب نمایشی است و درگاه بانکی به آن متصل نیست. اتصال پرداخت باید پس از راه‌اندازی بک‌اند و دریافت پذیرندگی معتبر انجام شود.</p></details>
+        <details><summary>چطور وضعیت سفارش را پیگیری کنم؟</summary><p>در نسخه عملیاتی باید روش پیگیری سفارش در این قسمت معرفی شود. در نسخه فعلی سفارش آزمایشی فقط در پنل نمایشی همین مرورگر دیده می‌شود.</p></details>
+        <details><summary>چطور با فروشگاه تماس بگیرم؟</summary><p>اطلاعات تماس نمونه در بخش ارتباط با ما قرار دارد؛ صاحب فروشگاه باید شماره، ایمیل و نشانی واقعی خود را جایگزین کند.</p></details>
+      </div>
+    </section>
+
+    <section class="contact-section section-shell" id="contact">
+      <div><span class="eyebrow">GET IN TOUCH</span><h2>با ما در ارتباط باش.</h2><p>پیش از انتشار، اطلاعات نمونه زیر را با اطلاعات واقعی فروشگاه جایگزین کنید.</p></div>
+      <div class="contact-details"><div><small>تلفن</small><strong>[شماره تماس فروشگاه]</strong></div><div><small>ایمیل</small><strong>[ایمیل پشتیبانی]</strong></div><div><small>نشانی</small><strong>[نشانی فروشگاه]</strong></div></div>
+      <div class="contact-warning">اطلاعات داخل کروشه، محتوای نمونه است و باید پیش از انتشار جایگزین شود.</div>
+    </section>
+
+    <section class="newsletter-section section-shell" id="newsletter">
+      <div><span class="eyebrow">STAY IN THE LOOP</span><h2>خبرهای خوب، زودتر به تو می‌رسند.</h2><p>فرم نمونه عضویت؛ برای دریافت واقعی ایمیل‌ها باید به سرویس خبرنامه متصل شود.</p></div>
+      <form id="newsletterForm" class="newsletter-form"><label for="newsletterEmail" class="visually-hidden">ایمیل</label><input id="newsletterEmail" type="email" placeholder="ایمیل شما" required><button type="submit">عضویت <span>←</span></button></form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand brand-light" href="#home"><img src="assets/tiasik-mark.svg" alt="" class="brand-mark"><span class="brand-word">TIASIK<span class="brand-dot">.</span><small>STYLE, YOUR WAY</small></span></a><p>انتخاب‌هایی برای هر روز؛ ساده، خوش‌ساخت و ماندگار.</p></div>
+      <div><h4>راهنمای خرید</h4><a href="#products">فروشگاه</a><a href="#about">درباره ما</a><a href="#size-guide">راهنمای سایزبندی</a></div>
+      <div><h4>خدمات مشتریان</h4><a href="#shipping">روش‌های ارسال</a><a href="#returns">شرایط بازگشت</a><a href="#faq">پرسش‌های متداول</a></div>
+      <div><h4>ارتباط با ما</h4><a href="#contact">اطلاعات تماس فروشگاه</a><span>اطلاعات نمونه؛ پیش از انتشار ویرایش شود</span><small>پیوند شبکه‌های اجتماعی را پیش از انتشار با نشانی واقعی خود جایگزین کنید.</small></div>
+    </div>
+    <div class="footer-bottom"><span>© ۱۴۰۵ TIASIK — تمامی حقوق محفوظ است.</span><span>طراحی‌شده برای تجربه خرید بهتر <b>✳</b></span></div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="سبد خرید نمایشی" aria-hidden="true" tabindex="-1">
+    <div class="drawer-head"><div><span class="eyebrow">YOUR SELECTION</span><h3>سبد خرید <small id="drawerItemCount">۰ کالا</small></h3></div><button class="close-btn" data-close-drawer aria-label="بستن">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><span>♧</span><b>سبدت هنوز خالیه</b><small>از بین انتخاب‌های این هفته چیزی پیدا کن.</small><button class="btn btn-primary" data-close-drawer>رفتن به فروشگاه</button></div>
+    <div class="drawer-bottom" id="drawerBottom"><div class="cart-subtotal"><span>جمع سبد خرید</span><strong id="cartSubtotal">۰ تومان</strong></div><small class="demo-warning">هزینه ارسال در این نسخه محاسبه نمی‌شود و مبلغ بالا فقط جمع آزمایشی کالاهاست.</small><button class="btn btn-primary btn-full" id="checkoutBtn">ادامه و ثبت سفارش <span>←</span></button></div>
+  </aside>
+
+  <div class="modal-backdrop" id="productModalBackdrop"></div>
+  <section class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-label="جزئیات محصول" aria-hidden="true" tabindex="-1">
+    <button class="close-btn modal-close" data-close-product aria-label="بستن">×</button>
+    <div id="productModalContent"></div>
+  </section>
+
+  <div class="modal-backdrop" id="checkoutBackdrop"></div>
+  <section class="checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-label="ثبت سفارش آزمایشی" aria-hidden="true" tabindex="-1">
+    <button class="close-btn modal-close" data-close-checkout aria-label="بستن">×</button>
+    <div class="checkout-content">
+      <span class="eyebrow">CHECKOUT / DEMO</span><h2>ثبت سفارش آزمایشی</h2><p class="demo-warning">فقط اطلاعات ساختگی وارد کن. نام، شماره و نشانی واردشده در حافظه همین مرورگر ذخیره می‌شود؛ به فروشنده یا سرور ارسال نمی‌شود. اطلاعات واقعی مشتری را وارد نکن.</p>
+      <form id="checkoutForm" class="checkout-form">
+        <label>نام و نام خانوادگی<input name="name" autocomplete="name" required minlength="3" placeholder="مثلاً سارا احمدی"></label>
+        <label>شماره موبایل<input name="phone" autocomplete="tel" inputmode="tel" required pattern="(?:09[0-9]{9}|۰۹[۰-۹]{9}|٠٩[٠-٩]{9})" placeholder="۰۹xxxxxxxxx"></label>
+        <label>نشانی تحویل<textarea name="address" autocomplete="street-address" required minlength="8" rows="3" placeholder="استان، شهر، خیابان، پلاک..."></textarea></label>
+        <div class="checkout-total"><span>مبلغ سفارش</span><strong id="checkoutTotal">۰ تومان</strong></div>
+        <button class="btn btn-primary btn-full" type="submit">ثبت سفارش آزمایشی</button>
+        <small class="demo-warning">این فرم پرداخت ندارد، سفارش واقعی ایجاد نمی‌کند و برای جمع‌آوری اطلاعات مشتری واقعی مناسب نیست.</small>
+      </form>
+    </div>
+  </section>
+
+  <div class="modal-backdrop" id="adminBackdrop"></div>
+  <section class="admin-modal owner-console" id="adminModal" role="dialog" aria-modal="true" aria-label="پنل صاحب فروشگاه، نسخه نمایشی محلی" aria-hidden="true" tabindex="-1">
+    <button class="close-btn modal-close" data-close-admin aria-label="بستن">×</button>
+    <div class="admin-head"><span class="eyebrow">OWNER CONSOLE / LOCAL DEMO</span><div class="owner-console-title-row"><div><h2>پنل صاحب فروشگاه</h2><p class="owner-console-subtitle">مدیریت نمایشی ظاهر، محصولات و سفارش‌های آزمایشی</p></div><span class="owner-access-chip">حالت پیش‌نمایش محلی</span></div><p class="demo-warning">این پنل فقط در اجرای محلی فایل (file://) با میانبر مخصوص پیش‌نمایش باز می‌شود و در نسخه میزبانی‌شده وب غیرفعال است. این محدودسازی یک احراز هویت یا کنترل دسترسی واقعی نیست؛ برای مدیریت فروشگاه عملیاتی همچنان به بک‌اند امن و احراز هویت سمت سرور نیاز است. فقط با داده‌های ساختگی استفاده شود.</p></div>
+    <div class="admin-stats"><div><small>محصولات</small><b id="adminProductCount">۰</b></div><div><small>سفارش‌های آزمایشی</small><b id="adminOrderCount">۰</b></div><div><small>موجودی کل</small><b id="adminStockCount">۰</b></div></div>
+    <div class="admin-toolbar"><h3>شخصی‌سازی فروشگاه</h3><button class="btn btn-outline" id="toggleStoreSettings" type="button" aria-expanded="false" aria-controls="adminSettingsPanel">ویرایش مشخصات</button></div>
+    <div class="admin-settings-panel" id="adminSettingsPanel" hidden>
+      <form id="storeSettingsForm" class="admin-form settings-form">
+        <label>نام فروشگاه<input name="storeName" maxlength="32" required></label>
+        <label>شعار کوتاه<input name="tagline" maxlength="48" required></label>
+        <label>عنوان سطر اول صفحه اصلی<input name="heroLine1" maxlength="40" required></label>
+        <label>عنوان سطر دوم صفحه اصلی<input name="heroLine2" maxlength="40" required></label>
+        <label class="wide">توضیح صفحه اصلی<textarea name="heroDescription" rows="2" maxlength="240" required></textarea></label>
+        <label>شماره تماس<input name="phone" inputmode="tel" maxlength="30"></label>
+        <label>ایمیل پشتیبانی<input name="email" type="email" maxlength="100"></label>
+        <label class="wide">نشانی فروشگاه<input name="address" maxlength="180"></label>
+        <label>رنگ تأکیدی<input name="accentColor" type="color"></label>
+        <label>رنگ پایه پس‌زمینه صفحه<input name="backgroundColor" type="color"></label>
+        <label>فونت فروشگاه
+          <select name="fontFamily" aria-describedby="fontSelectionHelp">
+            <optgroup label="فونت‌های مدرن و خوانا">
+              <option value="vazirmatn">وزیرمتن — مدرن و فارسی‌خوان</option>
+              <option value="segoe">Segoe UI — مدرن و ساده</option>
+              <option value="system">System UI — هماهنگ با دستگاه</option>
+              <option value="noto">Noto Sans Arabic — مناسب فارسی و عربی</option>
+              <option value="tahoma">Tahoma — خوانا و آشنا</option>
+              <option value="arial">Arial — ساده و عمومی</option>
+              <option value="trebuchet">Trebuchet MS — نرم و امروزی</option>
+            </optgroup>
+            <optgroup label="فونت‌های کلاسیک و رسمی">
+              <option value="georgia">Georgia — کلاسیک و شکیل</option>
+              <option value="times">Times New Roman — رسمی و کتابی</option>
+              <option value="palatino">Palatino Linotype — ظریف و ادبی</option>
+            </optgroup>
+          </select>
+        </label>
+        <p class="admin-helper wide font-selection-help" id="fontSelectionHelp">تغییر فونت در پیش‌نمایش زنده دیده می‌شود. این گزینه‌ها از فونت‌های نصب‌شده روی دستگاه بازدیدکننده استفاده می‌کنند؛ هیچ فونتی از اینترنت دانلود نمی‌شود. اگر یک فونت روی دستگاه موجود نباشد، مرورگر از جایگزین مناسب استفاده می‌کند؛ بنابراین ظاهر دقیق ممکن است بین دستگاه‌ها کمی فرق کند.</p>
+        <label>ظاهر کارت محصولات<select name="cardStyle"><option value="soft">نرم و گرد</option><option value="sharp">گوشه‌دار</option><option value="minimal">مینیمال</option></select></label>
+        <label>حالت نمایش سایت<select name="themeMode"><option value="light">روشن</option><option value="dark">تاریک</option></select></label>
+        <label>آپلود لوگوی فروشگاه (PNG/JPG/WebP)<input name="logoUpload" type="file" accept="image/png,image/jpeg,image/webp"></label>
+        <label>تعویض تصویر بنر صفحه اول (PNG/JPG/WebP)<input name="heroUpload" type="file" accept="image/png,image/jpeg,image/webp"></label>
+        <label class="wide inline-check"><input name="clearLogo" type="checkbox"> حذف لوگوی اختصاصی و استفاده از نشان پیش‌فرض</label>
+        <label class="wide inline-check"><input name="clearHero" type="checkbox"> حذف بنر اختصاصی و استفاده از تصویر پیش‌فرض</label>
+        <p class="admin-helper wide">برای هر تصویر حداکثر ۱ مگابایت انتخاب کن. فرمت‌های PNG، JPG و WebP پشتیبانی می‌شوند. لوگو و بنر در همین مرورگر ذخیره می‌شوند؛ برای انتقال به دستگاه دیگر باید از پشتیبان JSON استفاده شود. تصویرهای پیش‌فرض داخل بسته هستند و برای نمایش آن‌ها اتصال اینترنت لازم نیست. اگر نشانی HTTPS خارجی وارد کنی، مرورگر برای دریافت همان تصویر به میزبان بیرونی وصل می‌شود.</p>
+        <div class="appearance-preview wide" id="appearancePreview" aria-live="polite">
+          <div class="appearance-preview-heading"><strong>پیش‌نمایش زنده</strong><span id="appearancePreviewFontName">فونت انتخاب‌شده: وزیرمتن — مدرن و فارسی‌خوان</span></div>
+          <div class="appearance-preview-store">
+            <div class="appearance-preview-brand"><img id="appearancePreviewLogo" src="assets/tiasik-mark.svg" alt="پیش‌نمایش لوگو"><span><b id="appearancePreviewName">TIASIK</b><small id="appearancePreviewTagline">STYLE, YOUR WAY</small></span></div>
+            <div class="appearance-preview-hero"><div><small>پیش‌نمایش صفحه اصلی</small><h4 id="appearancePreviewHeadline">استایل تو، قانون توست.</h4><p id="appearancePreviewDescription">توضیح کوتاه فروشگاه در این قسمت نمایش داده می‌شود.</p></div><img id="appearancePreviewHero" src="assets/hero-fashion.svg" alt="پیش‌نمایش بنر"></div>
+            <div class="appearance-preview-product"><span>نمونه کارت محصول</span><b>محصول منتخب</b><strong>۱٬۲۵۰٬۰۰۰ تومان</strong></div>
+          </div>
+        </div>
+        <div class="wide settings-form-actions"><button class="btn btn-dark" type="submit">ذخیره و اعمال تغییرات</button><button class="btn btn-outline" type="button" id="resetAppearanceBtn">بازگردانی پیش‌فرض‌ها</button></div>
+      </form>
+      <p class="admin-helper">این تنظیمات فقط در همین مرورگر ذخیره می‌شوند؛ آن‌ها بین کاربران یا دستگاه‌ها همگام نمی‌شوند. محصول به سرور متصل نیست.</p>
+    </div>
+    <div class="admin-toolbar"><h3>فهرست محصولات</h3><button class="btn btn-dark" id="addProductBtn" type="button">+ محصول جدید</button></div>
+    <div id="adminProductFormHost"></div>
+    <div class="admin-products" id="adminProducts"></div>
+    <div class="admin-toolbar admin-orders-toolbar"><div><h3>سفارش‌های آزمایشی</h3><small>ثبت‌شده در همین مرورگر؛ همه وضعیت‌ها فقط نمایشی‌اند</small></div><button class="btn btn-outline" id="exportOrdersCsv" type="button">خروجی سفارش‌ها CSV</button></div>
+    <div class="admin-orders" id="adminOrders"></div>
+    <div class="admin-bottom"><button class="btn btn-outline" id="exportDataBtn" type="button">دریافت پشتیبان JSON</button><button class="btn btn-outline" id="importDataBtn" type="button">بازیابی پشتیبان JSON</button><input type="file" id="importBackupFile" accept="application/json,.json" aria-label="انتخاب فایل پشتیبان JSON برای بازیابی" hidden><button class="btn btn-outline" id="resetDataBtn" type="button">بازنشانی داده‌های دمو</button></div>
+    <div class="admin-notice">توجه: این پنل فقط برای نمایش و آزمایش است؛ ورود امن مدیر، پایگاه داده مرکزی و کنترل دسترسی سروری هنوز پیاده‌سازی نشده‌اند. اطلاعات سفارش‌های دمو فقط در همین مرورگر ذخیره می‌شوند.</div>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/virtual-fitting-3d.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
